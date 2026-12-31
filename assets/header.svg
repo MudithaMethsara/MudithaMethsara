@@ -83,13 +83,13 @@
 
         <!-- Metric 2: Automated Experience Years -->
         <g transform="translate(140, 0)">
-          <text x="0" y="0" class="stat-val">4 <tspan font-size="17" font-weight="500" fill="#555861">yr</tspan></text>
+          <text x="0" y="0" class="stat-val">5 <tspan font-size="17" font-weight="500" fill="#555861">yr</tspan></text>
           <text x="0" y="20" class="stat-lbl">Experience</text>
         </g>
 
         <!-- Metric 3: Automated Happy Clients -->
         <g transform="translate(245, 0)">
-          <text x="0" y="0" class="stat-val">43+</text>
+          <text x="0" y="0" class="stat-val">44+</text>
           <text x="0" y="20" class="stat-lbl">Happy clients</text>
         </g>
       </g>
